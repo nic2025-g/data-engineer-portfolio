@@ -32,7 +32,7 @@ pas la validation du projet de formation.
 | Pipeline d’orchestration des flux | Orchestration et automatisation | À documenter |
 | Puls-Events — Assistant culturel RAG | Python, Mistral AI, FAISS, LangChain, Streamlit | [Consulter la fiche](projets/puls-events/README.md) |
 | Avantages Sportifs | Python, PostgreSQL, Redpanda, dbt, Soda, Kestra, Slack et Power BI | [Consulter la fiche](projets/avantages-sportifs/README.md) |
-| Puls-Events — Étude du passage du POC au MVP | Architecture cloud, mémoire conversationnelle, recherche web, monitoring, backlog et budget | Étude de conception — rapport et support présentés en soutenance |
+| Puls-Events — Du POC au MVP (projet 13) | Conception d’architecture cloud, mémoire conversationnelle, recherche web, monitoring, backlog et budget | [Consulter le projet et les livrables](https://github.com/nic2025-g/projet-puls-events-mvp) |
 | ATLAS — mission en entreprise | Python, PostgreSQL, dbt, Power BI | [Consulter la fiche](projets/atlas/README.md) |
 
 ## Organisation
